@@ -152,7 +152,7 @@ uv run pytest tests/integration --cov=app
 | Image | Dockerfile                                     | Port | Notes |
 | ----- | ---------------------------------------------- | ---- | ----- |
 | API   | [`Dockerfile`](Dockerfile)                     | 8000 | `python:3.14-slim`, deps installed with uv, pip/setuptools removed |
-| Web   | [`frontend/Dockerfile`](frontend/Dockerfile)   | 3000 | Multi-stage `node:22-alpine`, Next.js standalone output, npm removed |
+| Web   | [`frontend/Dockerfile`](frontend/Dockerfile)   | 3000 | Multi-stage `node:22-alpine`, Next.js standalone output, npm removed! |
 
 The web image needs `NEXT_PUBLIC_API_URL` as a build arg:
 
