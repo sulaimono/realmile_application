@@ -1,6 +1,6 @@
 # Realmile Logistics
 
-A last-mile logistics and SLA tracking system. Staff scan parcels in from delivery partners, dispatch them to riders, track every status change, and watch delivery SLAs from a dashboard.
+A last-mile logistics and SLA tracking system. Staff scan parcels in from delivery partners, dispatch them to riders, track every status change, and watch delivery SLAs from a dashboard..
 
 This repo holds the two application tiers of the 3-tier app:
 
